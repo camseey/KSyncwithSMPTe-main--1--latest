@@ -518,9 +518,9 @@ def init_db():
     """)
     db.commit()
     if db.execute("SELECT COUNT(*) FROM movies").fetchone()[0] == 0:
-        seed(db)
-    ensure_seed_movies(db)
-    patch_movie_posters(db)
+        #seed(db)
+    #ensure_seed_movies(db)
+    #patch_movie_posters(db)
     db.close()
 
 
